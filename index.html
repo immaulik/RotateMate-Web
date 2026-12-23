@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RotateMate: screen rotation control for Android</title>
+  <meta name="description" content="Turn any Android app to portrait or landscape, and give each app its own rotation mode.">
+  <meta property="og:title" content="RotateMate: screen rotation control for Android">
+  <meta property="og:description" content="Turn any Android app to portrait or landscape, and give each app its own rotation mode.">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/dial.js" defer></script>
+</head>
+<body>
+  <div class="hero">
+    <header class="top"><div class="in">
+      <a class="brand" href="./"><img src="assets/icon.svg" alt="">RotateMate</a>
+      <nav aria-label="Main"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div></header>
+    <main class="band"><div class="in two">
+      <div>
+        <h1>Use any app upright or sideways</h1>
+        <p class="lead">RotateMate turns the screen the way you want it, even in apps that refuse to rotate. Choose one of 7 modes, and it stays that way.</p>
+        <!-- When the app is live, make this a link to https://play.google.com/store/apps/details?id=com.nacxo.rotatemate -->
+        <span class="pill">Coming soon to Google Play</span>
+        <p class="note">For phones with Android 8 or newer. Free, with ads.</p>
+      </div>
+      <div class="dialbox">
+        <div class="dial" role="group" aria-label="Try the 7 modes">
+          <div class="disc"></div>
+          <div class="needle"></div>
+          <div class="phone"><svg viewBox="0 0 84 90" aria-hidden="true"><path fill="#fff" d="M42 0 84 44H58v46H26V44H0z"/></svg></div>
+          <button type="button" aria-label="Auto" aria-pressed="true" data-angle="-20deg" data-hint="Turns with the phone in all 4 directions" style="--at:0.000deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(45) scale(.82)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g><path d="M4.65 -12.14A13 13 0 0 1 12.14 -4.65"/><path transform="rotate(-20.9)" d="M10.2-2.2 13 0l1.8-3"/><path d="M-4.65 12.14A13 13 0 0 1 -12.14 4.65"/><path transform="rotate(159.1)" d="M10.2-2.2 13 0l1.8-3"/></svg></button>
+          <button type="button" aria-label="Portrait" aria-pressed="false" data-angle="0deg" data-hint="Always upright" style="--at:51.429deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(0)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g></svg></button>
+          <button type="button" aria-label="Landscape" aria-pressed="false" data-angle="90deg" data-hint="Always sideways" style="--at:102.857deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(90)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g></svg></button>
+          <button type="button" aria-label="Reverse portrait" aria-pressed="false" data-angle="180deg" data-hint="Always upright, upside down" style="--at:154.286deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(180)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g></svg></button>
+          <button type="button" aria-label="Reverse landscape" aria-pressed="false" data-angle="-90deg" data-hint="Always sideways, the other way" style="--at:205.714deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-90)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g></svg></button>
+          <button type="button" aria-label="Auto landscape" aria-pressed="false" data-angle="78deg" data-hint="Stays sideways and turns to either side" style="--at:257.143deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(90) scale(.82)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g><path d="M-5.30 -11.87A13 13 0 0 1 5.30 -11.87"/><path transform="rotate(-65.9)" d="M10.2-2.2 13 0l1.8-3"/><path d="M5.30 11.87A13 13 0 0 1 -5.30 11.87"/><path transform="rotate(114.1)" d="M10.2-2.2 13 0l1.8-3"/></svg></button>
+          <button type="button" aria-label="System default" aria-pressed="false" data-angle="0deg" data-hint="Follows your phone's own setting" style="--at:308.571deg"><svg viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(0)"><rect x="-6" y="-11" width="12" height="22" rx="3"/><path d="M0-7.4v.01M-2 8h4"/></g><circle r="2"/></svg></button>
+        </div>
+        <div aria-live="polite"><p class="mode">Auto</p><p class="hint">Turns with the phone in all 4 directions</p></div>
+      </div>
+    </div></main>
+  </div>
+  <section class="band soft"><div class="in split">
+    <div>
+      <h2>Give an app its own mode</h2>
+      <p>Videos sideways, reading upright. Add a rule once, and RotateMate switches when you open that app. When you leave, your usual mode comes back.</p>
+      <p>The free version has 2 app rules.</p>
+    </div>
+    <div class="rules">
+      <div class="rule"><svg viewBox="-40 -40 80 80" aria-hidden="true"><g transform="rotate(90)"><rect x="-19" y="-36" width="38" height="72" rx="8" fill="#0c1013"/><rect x="-16" y="-33" width="32" height="66" rx="5" fill="#ff5a1f"/></g><path fill="#fff" d="M0-12 11 0H4v12h-8V0h-7z"/></svg><div><h3>Your video app</h3><span>Landscape</span></div></div>
+      <div class="rule"><svg viewBox="-40 -40 80 80" aria-hidden="true"><g transform="rotate(0)"><rect x="-19" y="-36" width="38" height="72" rx="8" fill="#0c1013"/><rect x="-16" y="-33" width="32" height="66" rx="5" fill="#ff5a1f"/></g><path fill="#fff" d="M0-12 11 0H4v12h-8V0h-7z"/></svg><div><h3>Your reading app</h3><span>Portrait</span></div></div>
+      <div class="rule"><svg viewBox="-40 -40 80 80" aria-hidden="true"><g transform="rotate(-20)"><rect x="-19" y="-36" width="38" height="72" rx="8" fill="#0c1013"/><rect x="-16" y="-33" width="32" height="66" rx="5" fill="#ff5a1f"/></g><path fill="#fff" d="M0-12 11 0H4v12h-8V0h-7z"/></svg><div><h3>Every other app</h3><span>Auto, or the mode you choose</span></div></div>
+    </div>
+  </div></section>
+  <section class="band shade"><div class="in split">
+    <div>
+      <h2>Change it without opening RotateMate</h2>
+      <p>Use the buttons in the notification, a Quick Settings tile or a small home screen widget. They always show the same mode as the app.</p>
+    </div>
+    <div class="panel" role="img" aria-label="The RotateMate notification with the buttons Auto, Portrait, Landscape and Off">
+      <b>RotateMate</b>
+      <div class="keys"><span>Auto</span><span>Portrait</span><span>Landscape</span><span>Off</span></div>
+    </div>
+  </div></section>
+  <section class="band"><div class="in">
+    <h2>What it asks for, and why</h2>
+    <ul class="why">
+      <li><h3>Display over other apps</h3><span>Needed to turn the screen while another app is open. RotateMate draws nothing visible over your apps.</span></li>
+      <li><h3>Notifications</h3><span>Shows the quick buttons. Rotation also works without it.</span></li>
+      <li><h3>Usage access</h3><span>Only for app rules, to know which app is open. Your apps and rules stay on your phone.</span></li>
+    </ul>
+    <p style="margin-top:32px"><a href="privacy.html">Read the privacy policy</a></p>
+  </div></section>
+  <footer class="band foot"><div class="in">
+    <span>© 2026 Nacxo. Google Play and Android are trademarks of Google LLC.</span>
+    <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
+  </div></footer>
+</body>
+</html>
